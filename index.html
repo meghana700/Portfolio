@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Meghana Mandava - Computer Science Student, Web Developer, and AI Enthusiast Portfolio">
+    <title>Meghana Mandava | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light-mode">
+    <!-- Custom Cursor -->
+    <div class="cursor" id="custom-cursor"></div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Background Decoration for Glassmorphism -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">MM.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#internships">Internships</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="assets/resume.pdf" download="Meghana_Mandava_Resume.pdf"
+                            class="btn btn-primary btn-sm px-3 rounded-pill fw-semibold shadow-sm">
+                            <i class="fas fa-download me-1"></i> Resume
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <button id="darkModeToggle" class="btn btn-icon theme-toggle" aria-label="Toggle Dark Mode">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section d-flex align-items-center min-vh-100 reveal">
+        <div class="container text-center text-lg-start">
+            <div class="row align-items-center flex-column-reverse flex-lg-row">
+                <div class="col-lg-6 mt-5 mt-lg-0">
+                    <p class="greeting-text mb-2">Hello, I'm</p>
+                    <h1 class="display-3 fw-bold mb-3 hero-title">Meghana Mandava</h1>
+                    <h2 class="h4 text-muted mb-4 tagline"><span id="typed-text"></span></h2>
+                    <p>
+                        I build clean, user-focused web experiences <br>
+                        by combining strong programming fundamentals with intelligent solutions.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary btn-lg custom-btn me-3 mb-3">View Projects</a>
+                        <a href="#contact" class="btn btn-outline-primary btn-lg custom-btn-outline me-3 mb-3">Contact
+                            Me</a>
+                        <a href="assets/resume.pdf" download="Meghana_Mandava_Resume.pdf"
+                            class="btn btn-outline-primary btn-lg custom-btn-outline mb-3"><i
+                                class="fas fa-download me-2"></i>Resume</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="profile-container">
+                        <img src="assets/profile.jpeg" alt="Meghana Mandava" class="profile-img shadow-lg">
+                        <div class="circle-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5 reveal">
+        <div class="container py-5">
+            <div class="section-title text-center mb-5">
+                <h2 class="fw-bold">About Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-start glass-card p-5 about-glass-card mx-auto" style="max-width: 700px;">
+                    <p class="mb-3 about-text">
+                        I’m a Computer Science student with a strong interest in building <span
+                            class="gradient-text fw-bold">meaningful, user-friendly digital experiences</span>. I enjoy
+                        transforming ideas into functional and visually appealing web applications, with a focus on
+                        creating solutions that are both elegant and practical.
+                    </p>
+                    <p class="mb-3 about-text">
+                        I’m particularly passionate about turning complex problems into <span
+                            class="gradient-text fw-bold">simple, intuitive solutions</span>. With a solid
+                        foundation in web development and a growing interest in intelligent systems, I aim to create
+                        technology that is not only innovative but also genuinely useful.
+                    </p>
+                    <p class="mb-3 about-text">
+                        My approach combines clean design with efficient logic, ensuring that everything I build is both
+                        visually refined and reliable. I’m constantly learning, experimenting, and pushing myself to
+                        grow—both technically and creatively.
+                    </p>
+                    <p class="mb-0 about-text">
+                        I believe in building solutions that go beyond functionality—solutions that are <span
+                            class="gradient-text fw-bold">thoughtful, impactful, and meaningful</span>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section py-5 reveal">
+        <div class="container py-5">
+            <div class="section-title text-center mb-5">
+                <h2 class="fw-bold">My Skills</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="row g-4 justify-content-center">
+
+                <!-- Programming -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-card skill-card h-100 p-4 text-center">
+                        <div class="skill-icon mb-3"><i class="fas fa-code"></i></div>
+                        <h4 class="h5 fw-bold mb-3">Programming</h4>
+                        <ul class="list-unstyled text-start skill-list">
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Python</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Java Basics</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>JavaScript</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>C</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-card skill-card h-100 p-4 text-center">
+                        <div class="skill-icon mb-3"><i class="fas fa-laptop-code"></i></div>
+                        <h4 class="h5 fw-bold mb-3">Web Dev</h4>
+                        <ul class="list-unstyled text-start skill-list">
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>HTML & CSS</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Bootstrap</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>React Basics</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Database & AI -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-card skill-card h-100 p-4 text-center">
+                        <div class="skill-icon mb-3"><i class="fas fa-brain"></i></div>
+                        <h4 class="h5 fw-bold mb-3">Database & AI</h4>
+                        <ul class="list-unstyled text-start skill-list">
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>MySQL & MongoDB</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Machine Learning</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>CNNs</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Prompt Engineering</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-card skill-card h-100 p-4 text-center">
+                        <div class="skill-icon mb-3"><i class="fas fa-tools"></i></div>
+                        <h4 class="h5 fw-bold mb-3">Tools</h4>
+                        <ul class="list-unstyled text-start skill-list">
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>VS Code</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Git</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Firebase Basics</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Canva</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-card skill-card h-100 p-4 text-center">
+                        <div class="skill-icon mb-3"><i class="fas fa-language"></i></div>
+                        <h4 class="h5 fw-bold mb-3">Languages</h4>
+                        <ul class="list-unstyled text-start skill-list">
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>English</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Telugu</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Hindi (Level: Beginning)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-card skill-card h-100 p-4 text-center">
+                        <div class="skill-icon mb-3"><i class="fas fa-users"></i></div>
+                        <h4 class="h5 fw-bold mb-3">Soft Skills</h4>
+                        <ul class="list-unstyled text-start skill-list">
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Problem Solving</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Effective Communication</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Team Collaboration</li>
+                            <li><i class="fas fa-check-circle me-2 text-primary"></i>Adaptability</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section py-5 reveal">
+        <div class="container py-5">
+            <div class="section-title text-center mb-5">
+                <h2 class="fw-bold">Featured Projects</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="row g-4 justify-content-center">
+
+                <!-- FocusForge -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card project-card h-100">
+                        <div class="project-img-wrapper">
+                            <img src="assets/focusforge.png" alt="FocusForge Project" class="img-fluid project-img">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-light custom-btn-sm"><i
+                                        class="fas fa-external-link-alt me-2"></i>View</a>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h4 class="h5 fw-bold">FocusForge</h4>
+                            <p class="text-primary small mb-2 fw-semibold">AI-Assisted Study Planner</p>
+                            <p class="small">A web-based productivity app with task management and distraction tracking,
+                                leveraging OpenAI API for personalized study recommendations.</p>
+                            <div class="tech-stack mt-3">
+                                <span class="badge">HTML/CSS</span>
+                                <span class="badge">JavaScript</span>
+                                <span class="badge">OpenAI API</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VitaSense -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card project-card h-100">
+                        <div class="project-img-wrapper">
+                            <img src="assets/vitasense.png" alt="VitaSense Project" class="img-fluid project-img">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-light custom-btn-sm"><i
+                                        class="fab fa-github me-2"></i>GitHub</a>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h4 class="h5 fw-bold">VitaSense</h4>
+                            <p class="text-primary small mb-2 fw-semibold">AI Skin Disease Identification</p>
+                            <p class="small">Engineered a CNN achieving 94% accuracy on clinical images, integrating an
+                                LLM to automate medical summaries for rural healthcare.</p>
+                            <div class="tech-stack mt-3">
+                                <span class="badge">Python</span>
+                                <span class="badge">TensorFlow</span>
+                                <span class="badge">Keras</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Smart Canteen -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card project-card h-100">
+                        <div class="project-img-wrapper">
+                            <img src="assets/canteen.png" alt="Smart Canteen Project" class="img-fluid project-img">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-light custom-btn-sm"><i
+                                        class="fas fa-external-link-alt me-2"></i>View</a>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h4 class="h5 fw-bold">Smart Canteen System</h4>
+                            <p class="text-primary small mb-2 fw-semibold">Management & Booking System</p>
+                            <p class="small">Production-ready system with role-based security and real-time booking,
+                                reducing wait times by 40% for 500+ users.</p>
+                            <div class="tech-stack mt-3">
+                                <span class="badge">Python</span>
+                                <span class="badge">MySQL</span>
+                                <span class="badge">Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vridhi -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card project-card h-100">
+                        <div class="project-img-wrapper">
+                            <!-- Vridhi Project Image -->
+                            <img src="assets/vridhi.jpg" alt="Vridhi Project" class="img-fluid project-img">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-light custom-btn-sm"><i
+                                        class="fas fa-external-link-alt me-2"></i>View</a>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h4 class="h5 fw-bold">Vridhi</h4>
+                            <p class="text-primary small mb-2 fw-semibold">Smart Dynamic Pricing Engine</p>
+                            <p class="small">An intelligent data-driven system built at a 48H hackathon to assist small
+                                retailers with adaptive, context-aware pricing recommendations using historical sales
+                                data algorithms.</p>
+                            <div class="tech-stack mt-3">
+                                <span class="badge">Machine Learning</span>
+                                <span class="badge">Data Analysis</span>
+                                <span class="badge">Decision Systems</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- High-Fidelity AI Content Synthesizer -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card project-card h-100">
+                        <div class="project-img-wrapper">
+                            <img src="assets/ai-synthesizer.png" alt="High-Fidelity AI Content Synthesizer"
+                                class="img-fluid project-img">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-light custom-btn-sm"><i
+                                        class="fab fa-github me-2"></i>GitHub</a>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h4 class="h5 fw-bold">AI Content Synthesizer</h4>
+                            <p class="text-primary small mb-2 fw-semibold">100% Offline Multimodal Studio</p>
+                            <p class="small">A decoupled pipeline integrating Llama 3 for script refinement, XTTS v2 for
+                                zero-shot human voice synthesis, and Whisper with FFmpeg for dynamic millisecond-perfect
+                                video transcription.</p>
+                            <div class="tech-stack mt-3">
+                                <span class="badge">Ollama (Llama 3)</span>
+                                <span class="badge">XTTS v2</span>
+                                <span class="badge">Whisper</span>
+                                <span class="badge">Streamlit</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="edu-section py-5 reveal">
+        <div class="container py-5">
+            <div class="section-title text-center mb-5">
+                <h2 class="fw-bold">Education</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- Degree 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card h-100 p-4 border-primary" style="border-width: 2px;">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <span class="badge bg-primary">2023 – 2027</span>
+                            <i class="fas fa-graduation-cap fs-4 text-primary"></i>
+                        </div>
+                        <h4 class="h5 fw-bold mb-2">B.Tech in Computer Science</h4>
+                        <p class="text-primary fw-semibold small mb-0">Lendi Institute of Engineering and Technology,
+                            VZM</p>
+                        <div
+                            class="mt-4 pt-3 border-top border-primary border-opacity-25 d-flex justify-content-between align-items-center">
+                            <span class="text-muted small fw-semibold">Overall CGPA</span>
+                            <span class="badge bg-primary fs-6 px-3 py-2 shadow-sm"><i
+                                    class="fas fa-star text-warning me-2"></i>9.38</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class XII -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card h-100 p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <span class="badge bg-secondary">2021 – 2023</span>
+                            <i class="fas fa-school fs-4 text-secondary"></i>
+                        </div>
+                        <h4 class="h5 fw-bold mb-2">Higher Secondary (Class XII)</h4>
+                        <p class="text-secondary fw-semibold small mb-0">Deeksha Junior College, VSKP</p>
+                        <div
+                            class="mt-4 pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                            <span class="text-muted small fw-semibold">Final Percentage</span>
+                            <span class="badge bg-secondary fs-6 px-3 py-2 shadow-sm text-white"><i
+                                    class="fas fa-award text-light me-2"></i>94%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class X -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card h-100 p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <span class="badge bg-secondary">2020 – 2021</span>
+                            <i class="fas fa-book fs-4 text-secondary"></i>
+                        </div>
+                        <h4 class="h5 fw-bold mb-2">Secondary School (Class X)</h4>
+                        <p class="text-secondary fw-semibold small mb-0">Sri.T.V.S.Rao Shrikrishna Vidya Mandir, VSKP
+                        </p>
+                        <div
+                            class="mt-4 pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                            <span class="text-muted small fw-semibold">Final Percentage</span>
+                            <span class="badge bg-secondary fs-6 px-3 py-2 shadow-sm text-white"><i
+                                    class="fas fa-award text-light me-2"></i>93%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internships Section -->
+    <section id="internships" class="internships-section py-5 reveal">
+        <div class="container py-5">
+            <div class="section-title text-center mb-5">
+                <h2 class="fw-bold">Internships & Research</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="row justify-content-center g-4">
+                <div class="col-lg-6">
+                    <div class="glass-card h-100 p-4 border-primary" style="border-width: 2px;">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <span class="badge bg-primary fs-6 px-3 py-2">Academic Project</span>
+                            <i class="fas fa-microscope fs-3 text-primary"></i>
+                        </div>
+                        <h4 class="h5 fw-bold mb-2">JNTUV Research Collaboration</h4>
+                        <p class="text-muted fw-semibold small mb-3">Collaborative project development under the
+                            guidance of a JNTUV Professor.</p>
+                        <ul class="text-muted small ps-3 mb-4">
+                            <li>Actively working on a specialized project, bridging academic concepts with hands-on
+                                technical solutions.</li>
+                            <li>Collaborating with academic mentors to research, design, and deliver impactful
+                                technology.</li>
+                        </ul>
+                        <button
+                            class="btn btn-outline-secondary btn-sm w-100 mt-auto d-flex align-items-center justify-content-center"
+                            disabled>
+                            <i class="fas fa-spinner fa-spin me-2"></i> Certificate In Progress
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="glass-card h-100 p-4 border-primary" style="border-width: 2px;">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <span class="badge bg-primary fs-6 px-3 py-2">4-Week Internship</span>
+                            <i class="fas fa-laptop-code fs-3 text-primary"></i>
+                        </div>
+                        <h4 class="h5 fw-bold mb-2">Qubitech & Wiser</h4>
+                        <p class="text-muted fw-semibold small mb-3">Successfully completed an intensive 4-week
+                            industrial internship.</p>
+                        <ul class="text-muted small ps-3 mb-4">
+                            <li>Gained professional training and exposure to industry-standard application development.
+                            </li>
+                            <li>Worked closely with mentors and team members to enhance technical problem-solving
+                                abilities.</li>
+                        </ul>
+                        <a href="assets/qubitech.jpeg" target="_blank"
+                            class="btn btn-outline-primary btn-sm w-100 mt-auto d-flex align-items-center justify-content-center">
+                            <i class="fas fa-certificate me-2"></i> View Certificate
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Achievements -->
+    <section id="experience" class="exp-section py-5 reveal">
+        <div class="container py-5">
+            <div class="section-title text-center mb-5">
+                <h2 class="fw-bold">Experience & Achievements</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="timeline">
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="glass-card p-4">
+                                <span class="badge bg-primary mb-2">Gate 2026</span>
+                                <h4 class="h5 fw-bold">Qualified GATE 2026</h4>
+                                <p class="text-muted small mb-2">Qualified GATE 2026 in Data Science & Artificial
+                                    Intelligence
+                                    (DA) with an AIR of 10,094 as a 3rd-year student.</p>
+                                <ul class="text-muted small ps-3 mb-0">
+                                    <li>Demonstrated strong foundational knowledge in machine learning algorithms,
+                                        calculus, and probability.</li>
+                                    <li>Achieved qualification well ahead of graduation, reflecting early academic
+                                        excellence.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="glass-card p-4">
+                                <span class="badge bg-primary mb-2">Hackathon Winner</span>
+                                <h4 class="h5 fw-bold">LNIT Summit 2K26 Hackathon 2.0</h4>
+                                <p class="text-muted small mb-2">Secured 2nd place and an Rs 50,000 prize in the LNIT
+                                    Summit 2K26 Hackathon 2.0 for a rapid tech prototype.</p>
+                                <ul class="text-muted small ps-3 mb-0">
+                                    <li>Collaborated within a fast-paced team environment under strict 48-hour time
+                                        constraints.</li>
+                                    <li>Engineered a functional MVP that addressed a real-world problem with an
+                                        innovative tech stack.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="glass-card p-4">
+                                <span class="badge bg-primary mb-2">Competition Winner</span>
+                                <h4 class="h5 fw-bold">Idea to Impact Sprint</h4>
+                                <p class="text-muted small mb-2">Won 3rd prize in the IDEA TO IMPACT SPRINT competition
+                                    at the prestigious IIM Open Campus Day.</p>
+                                <ul class="text-muted small ps-3 mb-0">
+                                    <li>Pitched a comprehensive business and technical model to a panel of expert
+                                        judges.</li>
+                                    <li>Highlighted the intersection of technical architecture and sustainable market
+                                        impact.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="glass-card p-4">
+                                <span class="badge bg-primary mb-2">Leadership</span>
+                                <h4 class="h5 fw-bold">R&D Lead - AI Verse Club</h4>
+                                <p class="text-muted small mb-2">Directing student innovation initiatives and
+                                    coordinating technical project development.</p>
+                                <ul class="text-muted small ps-3 mb-0">
+                                    <li>Spearheading the R&D division to foster AI-driven projects and upskill club
+                                        members.</li>
+                                    <li>Successfully managed the logistics and technical infrastructure for a 48-hour
+                                        hackathon accommodating over 400 participants.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="glass-card p-4">
+                                <span class="badge bg-primary mb-2">Certifications</span>
+                                <h4 class="h5 fw-bold">Professional Certifications</h4>
+                                <p class="text-muted small mb-2">Committed to continuous learning through
+                                    industry-standard credentials.</p>
+                                <ul class="text-muted small ps-3 mb-0">
+                                    <li><strong>English:</strong> Cambridge Upskill Certification.</li>
+                                    <li><strong>Security:</strong> Earned Fortinet FCP – FortiGate 7.6 Administrator
+                                        certification.</li>
+                                    <li><strong>Data & IoT:</strong> Certified by NPTEL in Python for Data Science and
+                                        Internet of Things.</li>
+                                    <li><strong>Industry:</strong> Completed foundational AICTE Internships.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events & Summits Section -->
+    <section id="events" class="events-section py-5 reveal">
+        <div class="container py-5">
+            <div class="section-title text-center mb-5">
+                <h2 class="fw-bold">Events & Summits</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- AI Summit -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card h-100 p-4 border-primary" style="border-width: 2px;">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <span class="badge bg-primary fs-6 px-3 py-2">AI Summit</span>
+                            <i class="fas fa-robot fs-3 text-primary"></i>
+                        </div>
+                        <h4 class="h5 fw-bold mb-2">AI Summit Vizag</h4>
+                        <p class="text-primary fw-semibold small mb-3">Children's Arena, Vizag</p>
+                        <p class="text-muted small mb-0">
+                            Gained deep insights into the symbiotic relationship between humans and AI. The summit
+                            emphasized that human creativity is mandatory to properly harness AI, and demonstrated the
+                            incredible potential of leveraging free AI tools to build wonderful projects.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Spark Event -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card h-100 p-4 border-primary" style="border-width: 2px;">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <span class="badge bg-primary fs-6 px-3 py-2">Spark Event</span>
+                            <i class="fas fa-lightbulb fs-3 text-primary"></i>
+                        </div>
+                        <h4 class="h5 fw-bold mb-2">Ratan Tata's Innovation Hub</h4>
+                        <p class="text-primary fw-semibold small mb-3">Entrepreneurship & Business</p>
+                        <p class="text-muted small mb-0">
+                            An inspiring event that significantly fueled my enthusiasm for entrepreneurship and business
+                            strategies. It provided valuable exposure to how modern businesses operate and innovate
+                            within the fast-paced technological industry.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- IIM Vizag -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card h-100 p-4 border-primary" style="border-width: 2px;">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <span class="badge bg-primary fs-6 px-3 py-2">Campus Day</span>
+                            <i class="fas fa-university fs-3 text-primary"></i>
+                        </div>
+                        <h4 class="h5 fw-bold mb-2">IIM Vizag Open Campus</h4>
+                        <p class="text-primary fw-semibold small mb-3">Indian Institute of Management, Vizag</p>
+                        <p class="text-muted small mb-0">
+                            Attended the prestigious IIM Vizag on the occasion of Open Campus Day. Actively participated
+                            in various collaborative events and competitions hosted by the university, broadening my
+                            perspective on management, innovation, and impact.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5 reveal">
+        <div class="container py-5">
+            <div class="section-title text-center mb-5">
+                <h2 class="fw-bold">Get In Touch</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-5">
+                    <div class="glass-card p-4 p-lg-5 h-100">
+                        <h4 class="fw-bold mb-4">Contact Information</h4>
+                        <p class="text-muted mb-4">Feel free to reach out for collaborations, project inquiries, or just
+                            to say hi!</p>
+
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="contact-icon me-3"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <p class="mb-0 fw-semibold">Email</p>
+                                <a href="mailto:mandavameghana15@gmail.com"
+                                    class="text-decoration-none">mandavameghana15@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="contact-icon me-3"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <p class="mb-0 fw-semibold">Phone</p>
+                                <a href="tel:+919949072607" class="text-decoration-none">+91 9949072607</a>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="contact-icon me-3"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <p class="mb-0 fw-semibold">Location</p>
+                                <a href="https://maps.google.com/?q=Visakhapatnam, AP" target="_blank"
+                                    class="text-decoration-none">Visakhapatnam, AP</a>
+                            </div>
+                        </div>
+
+                        <div class="social-links mt-4 pt-4 border-top">
+                            <a href="https://linkedin.com/in/meghana-mandava-11a77929b" target="_blank"
+                                class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/meghana700" target="_blank" class="social-btn"><i
+                                    class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="glass-card p-4 p-lg-5">
+                        <form action="https://api.web3forms.com/submit" method="POST" id="contactForm">
+                            <!-- Web3Forms Access Key -->
+                            <input type="hidden" name="access_key" value="288b94af-a16b-4f10-abf8-0560e88ecdfb">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="text" name="name" class="form-control glass-input" id="name"
+                                            placeholder="Your Name" required>
+                                        <label for="name">Your Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="email" name="email" class="form-control glass-input" id="email"
+                                            placeholder="Your Email" required>
+                                        <label for="email">Your Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <textarea name="message" class="form-control glass-input"
+                                            placeholder="Leave a message here" id="message" style="height: 150px"
+                                            required></textarea>
+                                        <label for="message">Message</label>
+                                    </div>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button class="btn btn-primary btn-lg custom-btn w-100" type="submit">Send
+                                        Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4 text-center">
+        <div class="container">
+            <p class="mb-0 text-muted small">&copy; 2026 Meghana Mandava. Built with passion.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
